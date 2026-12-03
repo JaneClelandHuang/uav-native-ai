@@ -147,7 +147,7 @@ Teams will maintain an evolving GitHub Pages project website documenting the eng
 
 ## Grading
 
-The course is graded on a 1,000-point scale. Assessment progresses from individual skill-building assignments to team project milestones and culminates in a final working system, project website, live demonstration, and individual oral defense.
+The course is graded on a 1,000-point scale. Assessment progresses from individual skill-building assignments to team project milestones and culminates in a final working system, project website, final team presentation, and individual oral defense.
 
 ### Individual Skill-Building Assignments — 400 points
 
@@ -190,7 +190,7 @@ Project milestones are maintained through the team's evolving GitHub Pages proje
 
 | Deliverable | Points |
 |---|---:|
-| D5 — Final Working System + Live Team Presentation | 150 |
+| D5 — Final Working System + Team Presentation | 150 |
 | D5 — Final Project Website / Engineering Evidence | 100 |
 | Individual Oral Project Defense | 100 |
 | **Subtotal** | **350** |

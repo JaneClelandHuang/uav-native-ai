@@ -47,7 +47,7 @@ assignment; team-project weeks (PW1–PW7) link to their deliverable on the
 | | Thu. Nov. 26 | **THANKSGIVING — no class** | | | |
 | **14 · PW6** | Tue. Dec. 1 | **Build and test day** (UG Commons), no presentations | Trusting an agent's verdict | — | Do your three D4 fault runs this week |
 | | Thu. Dec. 3 | **Team meetings** with the instructor (UG Commons): what's done, what isn't, the plan for Dec. 8 | Owning the scope | [Slides](https://docs.google.com/presentation/d/1GeGOggdKeOwMS23XH_vZl3ff2qr1ijaJ/edit?usp=sharing&ouid=104709123702489306200&rtpof=true&sd=true) | [D4: Testing Agent](project/d4.md) due **at the start of class** |
-| **15 · PW7** | Tue. Dec. 8 | **D5 final live demonstrations** (your team demos: 10 min + 5 min questions from an external panel) | Owning the result | [Slides](https://docs.google.com/presentation/d/1ESybdMY81YVPf76XXeFk13-zGI6O59Ac/edit?usp=sharing&ouid=104709123702489306200&rtpof=true&sd=true) | [D5: Final System](project/d5.md) presented; website due **Mon. Dec. 14** |
+| **15 · PW7** | Tue. Dec. 8 | **D5 final team presentations** (10 min + 10 min questions from an external panel) | Owning the result | [Slides](https://docs.google.com/presentation/d/1ESybdMY81YVPf76XXeFk13-zGI6O59Ac/edit?usp=sharing&ouid=104709123702489306200&rtpof=true&sd=true) | [D5: Final System](project/d5.md) presented; website due **Mon. Dec. 14** |
 | | Wed. Dec. 9 | Last class day | Course wrap-up / contingency as needed | | |
 | **Finals Week** | TBD | **Individual oral meetings / defense** (details to follow) | Live questions about your system | — | — |
 
@@ -66,7 +66,7 @@ assignment; team-project weeks (PW1–PW7) link to their deliverable on the
 | **D2 — Architecture + Architectural Spike** | 60 | Design a credible architecture and gather evidence about its riskiest decision. |
 | **D3 — Sprint Progress + Safety Cases** | 70 | Make substantial progress during the sprint and present it; add your FMECA and three GSN safety cases to your repo. |
 | **D4 — Testing Agent + Engineering Evidence** | 80 | Build a testing agent whose oracles come from your intent, and test it against injected faults. |
-| **D5 — Final System + Website** | 250 | Demonstrate the final system live (150) and make the engineering case for it on your website (100). |
-| **Individual Oral Defense** | — | Finals week; details to follow. |
+| **D5 — Final System + Website** | 250 | Present the final system (150) and make the engineering case for it on your website (100). |
+| **Individual Oral Defense** | 100 | Finals week; see [D5](project/d5.md#individual-oral-defense-finals-week). |
 
 </div>
