@@ -46,7 +46,7 @@ assignment; team-project weeks (PW1–PW7) link to their deliverable on the
 | **13 · PW5** | Tue. Nov. 24 | **D3 team presentations** (8 min + 5 min questions); testing agents | The running system is the evidence | — | [D3: Sprint Progress + Safety Cases](project/d3.md) presented |
 | | Thu. Nov. 26 | **THANKSGIVING — no class** | | | |
 | **14 · PW6** | Tue. Dec. 1 | **Build and test day** (UG Commons), no presentations | Trusting an agent's verdict | — | Do your three D4 fault runs this week |
-| | Thu. Dec. 3 | **Team meetings** with the instructor (UG Commons): what's done, what isn't, the plan for Dec. 8 | Owning the scope | [Slides](https://docs.google.com/presentation/d/1GeGOggdKeOwMS23XH_vZl3ff2qr1ijaJ/edit?usp=sharing&ouid=104709123702489306200&rtpof=true&sd=true) | [D4: Testing Agent](project/d4.md) due **at the start of class** |
+| | Thu. Dec. 3 | Guest: Matt Brauer, *UAV development* (classroom) | UAV development | [Slides](https://docs.google.com/presentation/d/1GeGOggdKeOwMS23XH_vZl3ff2qr1ijaJ/edit?usp=sharing&ouid=104709123702489306200&rtpof=true&sd=true) | [D4: Testing Agent](project/d4.md) due **at the start of class** |
 | **15 · PW7** | Tue. Dec. 8 | **D5 final team presentations** (10 min + 10 min questions from an external panel) | Owning the result | [Slides](https://docs.google.com/presentation/d/1ESybdMY81YVPf76XXeFk13-zGI6O59Ac/edit?usp=sharing&ouid=104709123702489306200&rtpof=true&sd=true) | [D5: Final System](project/d5.md) presented; website due **Mon. Dec. 14** |
 | | Wed. Dec. 9 | Last class day | Course wrap-up / contingency as needed | | |
 | **Finals Week** | TBD | **Individual oral meetings / defense** (details to follow) | Live questions about your system | — | — |

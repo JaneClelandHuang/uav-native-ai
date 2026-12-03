@@ -55,14 +55,11 @@ no direct commits to `main`.
 | **3** (Nov. 10–12) | **D2 spike gallery**; your slice as GitHub issues | **Hazard analysis (FMECA) and safety assurance cases (GSN)**; team safety analysis started in class | [Tue](https://docs.google.com/presentation/d/1vR7TI9qSxUCDd4cV22lZ1XSbE51QlM0q/edit?usp=sharing&ouid=104709123702489306200&rtpof=true&sd=true) · [Thu](https://docs.google.com/presentation/d/1Ols3_qgaTo2olq-t_BEZrjJjYXHGKbSr/edit?usp=sharing&ouid=104709123702489306200&rtpof=true&sd=true) |
 | **4** (Nov. 17–19) | **Project sprint**, UG Commons: team meetings with the instructor | **Project sprint**, UG Commons: team meetings with the instructor | [Slides](https://docs.google.com/presentation/d/1vydUll0Xi45Qx9yLQIrim6FCvADW9NXx/edit?usp=sharing&ouid=104709123702489306200&rtpof=true&sd=true) |
 | **5** (Nov. 24) | **D3 team presentations**; testing agents | Thanksgiving | — |
-| **6** (Dec. 1–3) | **Build and test**, UG Commons | **Team meetings** with the instructor, UG Commons | [Slides](https://docs.google.com/presentation/d/1GeGOggdKeOwMS23XH_vZl3ff2qr1ijaJ/edit?usp=sharing&ouid=104709123702489306200&rtpof=true&sd=true) |
+| **6** (Dec. 1–3) | **Build and test**, UG Commons | Guest: Matt Brauer, *UAV development* (classroom) | [Slides](https://docs.google.com/presentation/d/1GeGOggdKeOwMS23XH_vZl3ff2qr1ijaJ/edit?usp=sharing&ouid=104709123702489306200&rtpof=true&sd=true) |
 | **7** (Dec. 8) | **D5 final team presentations** | — | [Slides](https://docs.google.com/presentation/d/1ESybdMY81YVPf76XXeFk13-zGI6O59Ac/edit?usp=sharing&ouid=104709123702489306200&rtpof=true&sd=true) |
 | **Finals week** | **Individual oral meetings / defense** (details to follow) | | — |
 
 </div>
-
-A further guest, Matt Brauer on UAV development, will be scheduled when
-confirmed.
 
 ---
 
